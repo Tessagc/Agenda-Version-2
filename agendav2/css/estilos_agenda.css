@@ -1,0 +1,180 @@
+/* Estilo general para el documento */
+* {
+    font-family: "Calibri", "Arial";
+    margin: 0;
+    padding: 0;
+}
+
+/* h1 contactos*/
+#contenedor{
+    margin: 1em auto;
+    width: 80%;
+}
+
+/* fotos contactos, si las hay */
+img.foto {
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, .8);
+    margin-left: 0.2em;
+    margin-right: 1em;
+    vertical-align: middle;
+    width: 15%;
+}
+
+
+.contacto-impar, .contacto-par {
+    border-radius: 0.5em;
+    box-shadow: 3px 3px;
+    margin: 0.5em auto;
+    padding: 0.5em;
+    width: 35%;
+}
+
+.contacto-par {
+    background-color: #ededed;
+}
+
+.contacto-impar {
+    background-color: #d1d1d1;
+}
+
+main h1 {
+    border: 2px solid;
+    text-align: center;
+    text-transform: uppercase;
+}
+/* Enlaces*/
+a {
+    text-decoration-line: none;
+}
+
+.borrar{
+    color: red;
+    cursor: pointer;
+}
+
+.actualizar{
+    color: green;
+    cursor: pointer;
+}
+
+a:hover {
+    color: black;
+}
+
+a.borrar:hover, a.actualizar:hover{
+    color: blue;
+}
+
+
+/* Añadir un contacto*/
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#encabezadoContacto {
+    text-align: center;
+    font-size: 280%;
+    margin-top: 5%;
+}
+form {
+    width: 35%;
+    margin: 0 auto;
+    margin-top: 5%;
+    border: 2px solid;
+    border-radius: 10px;
+    background-color: lightblue;
+    display: grid;
+    place-items: center;
+}
+
+form *:not([type='submit']) {
+    background-color: white;
+    box-sizing: border-box;
+    padding: 1% 0;
+    width: 95%;
+}
+
+label.nuevoContacto {
+    display: block;
+    margin-top: 1em;
+    font-weight: bolder;
+    background-color: lightblue;
+}
+input:not([type='submit']), textarea {
+    border: 2px solid black;
+    border-radius: 4%; 
+    place-self: initial;
+}
+
+/* botones */
+button[type='submit'] {
+    border-radius: 4%;
+    margin-bottom: 0.5em;
+    background-color: white;
+    width: 20%;
+}
+
+button[type='submit']:hover {
+    color:blue;
+    border-color:blue;
+}
+
+#botonForm {
+    background-color: lightblue;
+}
+
+#añadir{
+    border: 1px solid black;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#añadir:hover{
+    color: blue;
+    border-color: blue;
+}
+
+/* parrafo de avisos al enviar un formulario de nuevo contacto */
+#avisoParrafo{
+    text-align: center;
+    font-size: 130%;
+    font-weight: bolder;
+    color: red;
+}
+
+.info {
+    color: blue;
+    font-size: 1.5em;
+    font-weight: bolder;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.error {
+    color: red;
+    font-size: 1.5em;
+    font-weight: bolder;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* mensajes de exito o fallo */
+#fallo {
+    background-color: rgb(238, 201, 201);
+    color: rgb(114, 22, 22);
+    font-size: 20px;
+    margin-top: 1%;
+    text-align: center;
+}
+
+#exito {
+    background-color: rgb(232, 252, 228);
+    color: rgb(9, 71, 25);
+    font-size: 20px;
+    margin-top: 1%;
+    text-align: center;
+}
